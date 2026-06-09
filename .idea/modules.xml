@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/01-jogo-da-velha-estruturado/01-jogo-da-velha-estruturado.iml" filepath="$PROJECT_DIR$/01-jogo-da-velha-estruturado/01-jogo-da-velha-estruturado.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02-jogo-da-velha-OO/02-jogo-da-velha-OO.iml" filepath="$PROJECT_DIR$/02-jogo-da-velha-OO/02-jogo-da-velha-OO.iml" />
+      <module fileurl="file://$PROJECT_DIR$/03-jogo-da-velha-try-catch/03-jogo-da-velha-try-catch.iml" filepath="$PROJECT_DIR$/03-jogo-da-velha-try-catch/03-jogo-da-velha-try-catch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/evolucao-jogo-da-velha.iml" filepath="$PROJECT_DIR$/.idea/evolucao-jogo-da-velha.iml" />
+    </modules>
+  </component>
+</project>
